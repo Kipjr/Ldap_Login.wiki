@@ -1,6 +1,4 @@
-# Home
-
-## Contents
+# Contents
 
 - Ldap
   - OpenLDAP
