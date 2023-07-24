@@ -1,4 +1,3 @@
-# Contents
 
 - Ldap
   - OpenLDAP
