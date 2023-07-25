@@ -38,7 +38,7 @@ Go to _https://piwigo_url/admin.php?page=plugin-Ldap_Login-configuration_ and se
     - Access Token URL
     - Resource URL (+[Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer))
       - Use _https://graph.microsoft.com/beta/me?$select=*_ to find all attributes
-      - Limit the amount of attributes with https://graph.microsoft.com/v1/me?$select=<attribute1>,<attribute2> (principle of least privilege)
+      - Limit the amount of attributes with https://graph.microsoft.com/v1/me?$select=<attribute1\>,\<attribute2\> (principle of least privilege)
     - JWKS URL (can be found when opening the **OpenID Connect metadata document**)
   - From **Authentication**:
     - Redirect URI
