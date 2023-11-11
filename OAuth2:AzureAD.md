@@ -6,6 +6,7 @@ Go to [Azure App Registration](https://entra.microsoft.com)
 ![image](https://github.com/Kipjr/Ldap_Login/assets/12066560/dc1adf82-9ec6-4605-9a1d-4d163dac695d)
 ## Authentication
 - Set the redirect URL
+  - `https://<piwigo_url>/admin.php?page=plugin&section=Ldap_Login/azure/callback.php`
 ![image](https://github.com/Kipjr/Ldap_Login/assets/12066560/baf7eef3-d9bb-4e44-be7e-482f08caef68)
 ## Certificate & Secrets
 - Create a secret and enter the contents to the plugin configuration page
